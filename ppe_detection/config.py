@@ -1,5 +1,5 @@
-# Camera sources to check at startup
-CAMERA_SOURCES = [0]
+# Camera sources and their locations to check at startup
+CAMERAS = {9: "Main gate", 0: "Main gate" }
 # Reconnect attempts before marking a camera offline
 MAX_RETRIES = 3
 # Seconds to wait between reconnect attempts
